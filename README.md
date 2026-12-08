@@ -46,6 +46,7 @@ Vanlife is a modern web application for booking and managing camper vans. Built 
    - Create a Firebase project at [firebase.google.com](https://firebase.google.com/)
    - Add your Firebase config to `src/firebase/firebase.js`
    - Seed the database using the provided script if needed
+   - Deploy the Firestore security rules (`firestore.rules`): `npx firebase-tools deploy --only firestore:rules`. They allow public reads of `vans` and only let an authenticated host write their own vans; everything else is denied.
 
 ### Running the App
 
